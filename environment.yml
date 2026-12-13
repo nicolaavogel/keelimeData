@@ -1,0 +1,18 @@
+# Tools for the keelime benchmark (vgan itself is built separately, see https://github.com/grenaud/vgan).
+# Versions used for the results: mafft 7.526, raxml 8.2, R 4.5.
+name: keelime-benchmark
+channels: [conda-forge, bioconda]
+dependencies:
+  - python>=3.9
+  - parallel
+  - mafft
+  - raxml
+  - vg=1.76
+  - r-base>=4.3
+  - r-ggplot2
+  - r-dplyr
+  - r-tidyr
+  - r-stringr
+  - r-ape
+  - r-writexl
+  - bioconductor-ggtree

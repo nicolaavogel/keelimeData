@@ -1,0 +1,8 @@
+# built databases and benchmark runs (rebuilt with db/build_dbs.sh and scripts/run_benchmark.sh)
+keelime_dir/
+runs/
+db/logs/
+# empirical reads are not distributed (see data/EMPIRICAL_DATA.md); place them in data/reads/ to rerun
+data/reads/B[123]_unmapped.fastq.gz
+data/reads/Ursidae.fq.gz
+data/reads/greenAnatidae.fq.gz

@@ -1,0 +1,143 @@
+IMPORTANT WARNING: Alignment column 29 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 36 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 1912 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 1913 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 1914 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 4092 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6674 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6675 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6676 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6677 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6678 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6679 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6680 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6681 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6682 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8876 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8915 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10742 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10743 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10744 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10745 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10746 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10747 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10748 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10749 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10750 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10751 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10752 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10753 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10754 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10755 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10756 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10757 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10758 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10759 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10760 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10761 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10762 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10763 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10764 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10765 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10766 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10767 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10768 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10769 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10770 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10771 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10772 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10773 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10774 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10775 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10776 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10777 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10778 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10779 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12935 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 12936 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 18633 contains only undetermined values which will be treated as missing data
+
+IMPORTANT WARNING
+Found 58 columns that contain only undetermined values which will be treated as missing data.
+Normally these columns should be excluded from the analysis.
+
+Just in case you might need it, an alignment file with 
+undetermined columns removed is printed to file empAstrict_aln.fa.reduced
+
+
+Using BFGS method to optimize GTR rate parameters, to disable this specify "--no-bfgs" 
+
+
+Alignment has 58 completely undetermined sites that will be automatically removed from the input data
+
+
+
+This is RAxML version 8.2.12 released by Alexandros Stamatakis on May 2018.
+
+With greatly appreciated code contributions by:
+Andre Aberer      (HITS)
+Simon Berger      (HITS)
+Alexey Kozlov     (HITS)
+Kassian Kobert    (HITS)
+David Dao         (KIT and HITS)
+Sarah Lutteropp   (KIT and HITS)
+Nick Pattengale   (Sandia)
+Wayne Pfeiffer    (SDSC)
+Akifumi S. Tanabe (NRIFS)
+Charlie Taylor    (UF)
+
+
+Alignment has 7535 distinct alignment patterns
+
+Proportion of gaps and completely undetermined characters in this alignment: 18.50%
+
+RAxML rapid hill-climbing mode
+
+Using 1 distinct models/data partitions with joint branch length optimization
+
+
+Executing 1 inferences on the original alignment using 1 distinct complete random trees
+
+All free model parameters will be estimated by RAxML
+ML estimate of 25 per site rate categories
+
+Likelihood of final tree will be evaluated and optimized under GAMMA
+
+GAMMA Model parameters will be estimated up to an accuracy of 0.1000000000 Log Likelihood units
+
+Partition: 0
+Alignment Patterns: 7535
+Name: No Name Provided
+DataType: DNA
+Substitution Matrix: HKY85
+Base frequencies: ML estimate
+
+
+
+
+RAxML was called as follows:
+
+raxmlHPC-PTHREADS -s empAstrict_aln.fa -m GTRCATX -n empAstrict -p 76 -T 8 -d --HKY85 
+
+
+Partition: 0 with name: No Name Provided
+Initial base frequencies, prior to ML estimate: 0.250 0.250 0.250 0.250 
+
+Inference[0]: Time 37.504421 CAT-based likelihood -187213.666276, best rearrangement setting 20
+alpha[0]: 1.000000 rates[0] ac ag at cg ct gt: 1.000000 18.157143 1.000000 1.000000 18.157143 1.000000 ML estimate base freqs[0]: 0.359619 0.328924 0.151311 0.160146 
+
+
+Conducting final model optimizations on all 1 trees under GAMMA-based models ....
+
+Inference[0] final GAMMA-based Likelihood: -206569.728556 tree written to file /maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/min_sen/trees/RAxML_result.empAstrict
+
+
+Starting final GAMMA-based thorough Optimization on tree 0 likelihood -206569.728556 .... 
+
+Final GAMMA-based Score of best tree -206565.642758
+
+Program execution info written to /maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/min_sen/trees/RAxML_info.empAstrict
+Best-scoring ML tree written to: /maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/min_sen/trees/RAxML_bestTree.empAstrict
+
+Overall execution time: 80.027425 secs or 0.022230 hours or 0.000926 days
+

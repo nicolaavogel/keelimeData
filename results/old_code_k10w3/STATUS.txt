@@ -1,0 +1,7 @@
+[2026-12-01 14:38:02] chain started on dandycomp07fl.unicph.domain
+[2026-12-01 14:55:55] vgan rebuilt (2026-12-01_14:55:54)
+[2026-12-01 14:57:53] check OK: giraffe rebuilt its index with k=10 w=3 (Consensus length 16686)
+[2026-12-01 14:57:54] keelime runs (-M <db>.sen) started
+[2026-12-01 15:50:47] [2026-12-01 15:50:47] done: 189 ok, 3 failed
+[2026-12-01 16:11:32] postprocess: 6/6 trees, plotsdone
+[2026-12-01 16:11:32] finished: results in /maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/min_sen (tables/, trees/, plots/, keelimeResults_vgan4.xlsx)

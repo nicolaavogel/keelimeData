@@ -1,0 +1,151 @@
+Comparison.Sequence.Tool	Simulated.Age 	Number of reads	Simulated.Substitutions 	No.Correct.Bases
+endoCaller	modern	500	0	11960
+endoCaller	10 kya	500	5	11925
+endoCaller	100 kya	500	14	11664
+endoCaller	500 kya	500	111	11976
+endoCaller	1 mya	500	216	11795
+endoCaller	3 mya	500	646	10709
+endoCaller	5 mya	500	1132	8251
+endoCaller	10 mya	500	2040	2867
+endoCaller	20 mya	500	3780	0
+endoCaller	50 mya 	500	7231	0
+keelime_strict	modern	500	0	11459
+keelime_strict	10 kya	500	5	11602
+keelime_strict	100 kya	500	14	11311
+keelime_strict	500 kya	500	111	11796
+keelime_strict	1 mya	500	216	11589
+keelime_strict	3 mya	500	646	11225
+keelime_strict	5 mya	500	1132	11664
+keelime_strict	10 mya	500	2040	8897
+keelime_strict	20 mya	500	3780	3406
+keelime_strict	50 mya 	500	7231	0
+keelime_normal	modern	500	0	11484
+keelime_normal	10 kya	500	5	11602
+keelime_normal	100 kya	500	14	11313
+keelime_normal	500 kya	500	111	11796
+keelime_normal	1 mya	500	216	11593
+keelime_normal	3 mya	500	646	11263
+keelime_normal	5 mya	500	1132	11667
+keelime_normal	10 mya	500	2040	8909
+keelime_normal	20 mya	500	3780	3406
+keelime_normal	50 mya 	500	7231	0
+keelime_reckless	modern	500	0	11484
+keelime_reckless	10 kya	500	5	11602
+keelime_reckless	100 kya	500	14	11318
+keelime_reckless	500 kya	500	111	11797
+keelime_reckless	1 mya	500	216	11594
+keelime_reckless	3 mya	500	646	11271
+keelime_reckless	5 mya	500	1132	11670
+keelime_reckless	10 mya	500	2040	8912
+keelime_reckless	20 mya	500	3780	3406
+keelime_reckless	50 mya 	500	7231	0
+SPAdes	modern	500	0	0
+SPAdes	10 kya	500	5	0
+SPAdes	100 kya	500	14	0
+SPAdes	500 kya	500	111	0
+SPAdes	1 mya	500	216	0
+SPAdes	3 mya	500	646	0
+SPAdes	5 mya	500	1132	0
+SPAdes	10 mya	500	2040	0
+SPAdes	20 mya	500	3780	0
+SPAdes	50 mya 	500	7231	0
+endoCaller	modern	5000	0	16567
+endoCaller	10 kya	5000	5	16595
+endoCaller	100 kya	5000	14	16579
+endoCaller	500 kya	5000	111	16667
+endoCaller	1 mya	5000	216	16609
+endoCaller	3 mya	5000	646	16417
+endoCaller	5 mya	5000	1132	15378
+endoCaller	10 mya	5000	2040	10089
+endoCaller	20 mya	5000	3780	1626
+endoCaller	50 mya 	5000	7231	0
+keelime_strict	modern	5000	0	16527
+keelime_strict	10 kya	5000	5	16626
+keelime_strict	100 kya	5000	14	16634
+keelime_strict	500 kya	5000	111	16512
+keelime_strict	1 mya	5000	216	16565
+keelime_strict	3 mya	5000	646	16635
+keelime_strict	5 mya	5000	1132	16427
+keelime_strict	10 mya	5000	2040	15912
+keelime_strict	20 mya	5000	3780	8905
+keelime_strict	50 mya 	5000	7231	418
+keelime_normal	modern	5000	0	16565
+keelime_normal	10 kya	5000	5	16635
+keelime_normal	100 kya	5000	14	16670
+keelime_normal	500 kya	5000	111	16551
+keelime_normal	1 mya	5000	216	16592
+keelime_normal	3 mya	5000	646	16686
+keelime_normal	5 mya	5000	1132	16507
+keelime_normal	10 mya	5000	2040	16049
+keelime_normal	20 mya	5000	3780	8916
+keelime_normal	50 mya 	5000	7231	418
+keelime_reckless	modern	5000	0	16566
+keelime_reckless	10 kya	5000	5	16635
+keelime_reckless	100 kya	5000	14	16670
+keelime_reckless	500 kya	5000	111	16551
+keelime_reckless	1 mya	5000	216	16598
+keelime_reckless	3 mya	5000	646	16687
+keelime_reckless	5 mya	5000	1132	16541
+keelime_reckless	10 mya	5000	2040	16068
+keelime_reckless	20 mya	5000	3780	8917
+keelime_reckless	50 mya 	5000	7231	418
+SPAdes	modern	5000	0	16306
+SPAdes	10 kya	5000	5	16082
+SPAdes	100 kya	5000	14	16555
+SPAdes	500 kya	5000	111	16032
+SPAdes	1 mya	5000	216	15306
+SPAdes	3 mya	5000	646	16263
+SPAdes	5 mya	5000	1132	16353
+SPAdes	10 mya	5000	2040	15744
+SPAdes	20 mya	5000	3780	16425
+SPAdes	50 mya 	5000	7231	16737
+endoCaller	modern	25000	0	16657
+endoCaller	10 kya	25000	5	16664
+endoCaller	100 kya	25000	14	16656
+endoCaller	500 kya	25000	111	16651
+endoCaller	1 mya	25000	216	16683
+endoCaller	3 mya	25000	646	16618
+endoCaller	5 mya	25000	1132	16270
+endoCaller	10 mya	25000	2040	13096
+endoCaller	20 mya	25000	3780	3842
+endoCaller	50 mya	25000	7231	0
+keelime_strict	modern	25000	0	16612
+keelime_strict	10 kya	25000	5	16602
+keelime_strict	100 kya	25000	14	16552
+keelime_strict	500 kya	25000	111	16700
+keelime_strict	1 mya	25000	216	16588
+keelime_strict	3 mya	25000	646	16585
+keelime_strict	5 mya	25000	1132	16475
+keelime_strict	10 mya	25000	2040	16413
+keelime_strict	20 mya	25000	3780	11459
+keelime_strict	50 mya 	25000	7231	1196
+keelime_normal	modern	25000	0	16637
+keelime_normal	10 kya	25000	5	16606
+keelime_normal	100 kya	25000	14	16562
+keelime_normal	500 kya	25000	111	16710
+keelime_normal	1 mya	25000	216	16614
+keelime_normal	3 mya	25000	646	16652
+keelime_normal	5 mya	25000	1132	16550
+keelime_normal	10 mya	25000	2040	16599
+keelime_normal	20 mya	25000	3780	11480
+keelime_normal	50 mya 	25000	7231	1197
+keelime_reckless	modern	25000	0	16662
+keelime_reckless	10 kya	25000	5	16608
+keelime_reckless	100 kya	25000	14	16570
+keelime_reckless	500 kya	25000	111	16712
+keelime_reckless	1 mya	25000	216	16616
+keelime_reckless	3 mya	25000	646	16675
+keelime_reckless	5 mya	25000	1132	16569
+keelime_reckless	10 mya	25000	2040	16623
+keelime_reckless	20 mya	25000	3780	11481
+keelime_reckless	50 mya 	25000	7231	1197
+SPAdes	modern	25000	0	16552
+SPAdes	10 kya	25000	5	16579
+SPAdes	100 kya	25000	14	16575
+SPAdes	500 kya	25000	111	16575
+SPAdes	1 mya	25000	216	16603
+SPAdes	3 mya	25000	646	16541
+SPAdes	5 mya	25000	1132	16720
+SPAdes	10 mya	25000	2040	17017
+SPAdes	20 mya	25000	3780	17017
+SPAdes	50 mya	25000	7231	17017

@@ -1,0 +1,101 @@
+Tool	Coverage	NoFrag	Correct.Bases	Miss	Organelle
+keelime_strict	~27,4X	10000	15427	Altai marmot	Mitochondrion					
+keelime_strict	~20,5X	7500	15486	Altai marmot	Mitochondrion					
+keelime_strict	~13,7X	5000	15480	Altai marmot	Mitochondrion					
+keelime_strict	~6,8X	2500	15588	Altai marmot	Mitochondrion					
+keelime_strict	~2,7X	1000	14624	Altai marmot	Mitochondrion					
+keelime_normal	~27,4X	10000	16159	Altai marmot	Mitochondrion					
+keelime_normal	~20,5X	7500	16182	Altai marmot	Mitochondrion					
+keelime_normal	~13,7X	5000	16276	Altai marmot	Mitochondrion					
+keelime_normal	~6,8X	2500	16110	Altai marmot	Mitochondrion					
+keelime_normal	~2,7X	1000	14798	Altai marmot	Mitochondrion					
+keelime_reckless	~27,4X	10000	16212	Altai marmot	Mitochondrion					
+keelime_reckless	~20,5X	7500	16228	Altai marmot	Mitochondrion					
+keelime_reckless	~13,7X	5000	16345	Altai marmot	Mitochondrion					
+keelime_reckless	~6,8X	2500	16121	Altai marmot	Mitochondrion					
+keelime_reckless	~2,7X	1000	14812	Altai marmot	Mitochondrion					
+SPAdes	~27,4X	10000	16442	Altai marmot	Mitochondrion					16475
+SPAdes	~20,5X	7500	16435	Altai marmot	Mitochondrion					14828
+SPAdes	~13,7X	5000	15970	Altai marmot	Mitochondrion					6098
+SPAdes	~6,8X	2500	4255	Altai marmot	Mitochondrion					0
+SPAdes	~2,7X	1000	0	Altai marmot	Mitochondrion					0
+endoCaller	~27,4X	10000	15754	Altai marmot	Mitochondrion					15537
+endoCaller	~20,5X	7500	15611	Altai marmot	Mitochondrion					15273
+endoCaller	~13,7X	5000	15319	Altai marmot	Mitochondrion					14859
+endoCaller	~6,8X	2500	14684	Altai marmot	Mitochondrion					13757
+endoCaller	~2,7X	1000	12014	Altai marmot	Mitochondrion					9864
+keelime_strict	~27,4X	10000	15912	Cave bear	Mitochondrion					
+keelime_strict	~20,5X	7500	15842	Cave bear	Mitochondrion					
+keelime_strict	~13,7X	5000	15716	Cave bear	Mitochondrion					
+keelime_strict	~6,8X	2500	15757	Cave bear	Mitochondrion					
+keelime_strict	~2,7X	1000	14869	Cave bear	Mitochondrion					
+keelime_normal	~27,4X	10000	16538	Cave bear	Mitochondrion					
+keelime_normal	~20,5X	7500	16417	Cave bear	Mitochondrion					
+keelime_normal	~13,7X	5000	16397	Cave bear	Mitochondrion					
+keelime_normal	~6,8X	2500	16345	Cave bear	Mitochondrion					
+keelime_normal	~2,7X	1000	15077	Cave bear	Mitochondrion					
+keelime_reckless	~27,4X	10000	16550	Cave bear	Mitochondrion					
+keelime_reckless	~20,5X	7500	16504	Cave bear	Mitochondrion					
+keelime_reckless	~13,7X	5000	16405	Cave bear	Mitochondrion					
+keelime_reckless	~6,8X	2500	16364	Cave bear	Mitochondrion					
+keelime_reckless	~2,7X	1000	15075	Cave bear	Mitochondrion					
+SPAdes	~27,4X	10000	16543	Cave bear	Mitochondrion					16319
+SPAdes	~20,5X	7500	16543	Cave bear	Mitochondrion					11818
+SPAdes	~13,7X	5000	15735	Cave bear	Mitochondrion					2298
+SPAdes	~6,8X	2500	4278	Cave bear	Mitochondrion					0
+SPAdes	~2,7X	1000	0	Cave bear	Mitochondrion					0
+endoCaller	~27,4X	10000	16273	Cave bear	Mitochondrion					12005
+endoCaller	~20,5X	7500	16307	Cave bear	Mitochondrion					11955
+endoCaller	~13,7X	5000	16188	Cave bear	Mitochondrion					11232
+endoCaller	~6,8X	2500	15359	Cave bear	Mitochondrion					10226
+endoCaller	~2,7X	1000	12704	Cave bear	Mitochondrion					6993
+keelime_strict	~27,4X	10000	15603	Mastodon	Mitochondrion					
+keelime_strict	~20,5X	7500	15739	Mastodon	Mitochondrion					
+keelime_strict	~13,7X	5000	15473	Mastodon	Mitochondrion					
+keelime_strict	~6,8X	2500	15425	Mastodon	Mitochondrion					
+keelime_strict	~2,7X	1000	13860	Mastodon	Mitochondrion					
+keelime_normal	~27,4X	10000	16260	Mastodon	Mitochondrion					
+keelime_normal	~20,5X	7500	16266	Mastodon	Mitochondrion					
+keelime_normal	~13,7X	5000	16197	Mastodon	Mitochondrion					
+keelime_normal	~6,8X	2500	16014	Mastodon	Mitochondrion					
+keelime_normal	~2,7X	1000	14015	Mastodon	Mitochondrion					
+keelime_reckless	~27,4X	10000	16297	Mastodon	Mitochondrion					
+keelime_reckless	~20,5X	7500	16271	Mastodon	Mitochondrion					
+keelime_reckless	~13,7X	5000	16213	Mastodon	Mitochondrion					
+keelime_reckless	~6,8X	2500	16022	Mastodon	Mitochondrion					
+keelime_reckless	~2,7X	1000	14016	Mastodon	Mitochondrion					
+SPAdes	~27,4X	10000	16421	Mastodon	Mitochondrion					16226
+SPAdes	~20,5X	7500	16394	Mastodon	Mitochondrion					13500
+SPAdes	~13,7X	5000	16464	Mastodon	Mitochondrion					4873
+SPAdes	~6,8X	2500	6658	Mastodon	Mitochondrion					0
+SPAdes	~2,7X	1000	0	Mastodon	Mitochondrion					0
+endoCaller	~27,4X	10000	11772	Mastodon	Mitochondrion					11185
+endoCaller	~20,5X	7500	11139	Mastodon	Mitochondrion					10374
+endoCaller	~13,7X	5000	11151	Mastodon	Mitochondrion					9714
+endoCaller	~6,8X	2500	8975	Mastodon	Mitochondrion					7580
+endoCaller	~2,7X	1000	5964	Mastodon	Mitochondrion					4889
+keelime_strict	~27,4X	97775	158547	Dwarf birch	Chloroplast					151614
+keelime_strict	~20,5X	73153	158458	Dwarf birch	Chloroplast					151215
+keelime_strict	~13,7X	48887	157486	Dwarf birch	Chloroplast					151134
+keelime_strict	~6,8X	24265	156540	Dwarf birch	Chloroplast					148618
+keelime_strict	~2,7X	9635	138921	Dwarf birch	Chloroplast					123190
+keelime_normal	~27,4X	97775	158613	Dwarf birch	Chloroplast					153841
+keelime_normal	~20,5X	73153	158483	Dwarf birch	Chloroplast					153396
+keelime_normal	~13,7X	48887	157535	Dwarf birch	Chloroplast					153080
+keelime_normal	~6,8X	24265	156551	Dwarf birch	Chloroplast					149693
+keelime_normal	~2,7X	9635	138977	Dwarf birch	Chloroplast					123453
+keelime_reckless	~27,4X	97775	158961	Dwarf birch	Chloroplast					155404
+keelime_reckless	~20,5X	73153	158963	Dwarf birch	Chloroplast					155021
+keelime_reckless	~13,7X	48887	158479	Dwarf birch	Chloroplast					154929
+keelime_reckless	~6,8X	24265	157706	Dwarf birch	Chloroplast					151711
+keelime_reckless	~2,7X	9635	140307	Dwarf birch	Chloroplast					124985
+SPAdes	~27,4X	97775	134591	Dwarf birch	Chloroplast					134039
+SPAdes	~20,5X	73153	134570	Dwarf birch	Chloroplast					127939
+SPAdes	~13,7X	48887	131287	Dwarf birch	Chloroplast					71698
+SPAdes	~6,8X	24265	61305	Dwarf birch	Chloroplast					7756
+SPAdes	~2,7X	9635	2172	Dwarf birch	Chloroplast					0
+endoCaller	~27,4X	97775	106194	Dwarf birch	Chloroplast					106150
+endoCaller	~20,5X	73153	106191	Dwarf birch	Chloroplast					106158
+endoCaller	~13,7X	48887	106129	Dwarf birch	Chloroplast					106087
+endoCaller	~6,8X	24265	105810	Dwarf birch	Chloroplast					104922
+endoCaller	~2,7X	9635	96997	Dwarf birch	Chloroplast					93992

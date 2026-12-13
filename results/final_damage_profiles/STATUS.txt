@@ -1,0 +1,3 @@
+[2026-12-09 12:54:18] divergence + downsample with dhigh profiles (PBHigh), vgan_final
+[2026-12-09 13:05:04] [2026-12-09 13:05:04] done: 123 ok, 3 failed
+[2026-12-09 13:10:38] postprocess: 6/6 trees, plotsdone

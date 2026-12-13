@@ -1,0 +1,103 @@
+IMPORTANT WARNING: Alignment column 1570 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6830 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6831 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6832 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6833 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6835 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6836 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6839 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6840 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6841 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6842 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6843 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6844 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6845 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6846 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6847 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6848 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6849 contains only undetermined values which will be treated as missing data
+
+IMPORTANT WARNING
+Found 18 columns that contain only undetermined values which will be treated as missing data.
+Normally these columns should be excluded from the analysis.
+
+Just in case you might need it, an alignment file with 
+undetermined columns removed is printed to file empBstrict_aln.fa.reduced
+
+
+Using BFGS method to optimize GTR rate parameters, to disable this specify "--no-bfgs" 
+
+
+Alignment has 18 completely undetermined sites that will be automatically removed from the input data
+
+
+
+This is RAxML version 8.2.12 released by Alexandros Stamatakis on May 2018.
+
+With greatly appreciated code contributions by:
+Andre Aberer      (HITS)
+Simon Berger      (HITS)
+Alexey Kozlov     (HITS)
+Kassian Kobert    (HITS)
+David Dao         (KIT and HITS)
+Sarah Lutteropp   (KIT and HITS)
+Nick Pattengale   (Sandia)
+Wayne Pfeiffer    (SDSC)
+Akifumi S. Tanabe (NRIFS)
+Charlie Taylor    (UF)
+
+
+Alignment has 2987 distinct alignment patterns
+
+Proportion of gaps and completely undetermined characters in this alignment: 4.39%
+
+RAxML rapid hill-climbing mode
+
+Using 1 distinct models/data partitions with joint branch length optimization
+
+
+Executing 1 inferences on the original alignment using 1 distinct complete random trees
+
+All free model parameters will be estimated by RAxML
+ML estimate of 25 per site rate categories
+
+Likelihood of final tree will be evaluated and optimized under GAMMA
+
+GAMMA Model parameters will be estimated up to an accuracy of 0.1000000000 Log Likelihood units
+
+Partition: 0
+Alignment Patterns: 2987
+Name: No Name Provided
+DataType: DNA
+Substitution Matrix: HKY85
+Base frequencies: ML estimate
+
+
+
+
+RAxML was called as follows:
+
+raxmlHPC-PTHREADS -s empBstrict_aln.fa -m GTRCATX -n empBstrict -p 76 -T 8 -d --HKY85 
+
+
+Partition: 0 with name: No Name Provided
+Initial base frequencies, prior to ML estimate: 0.250 0.250 0.250 0.250 
+
+Inference[0]: Time 3.149335 CAT-based likelihood -62705.671287, best rearrangement setting 10
+alpha[0]: 1.000000 rates[0] ac ag at cg ct gt: 1.000000 44.691117 1.000000 1.000000 44.691117 1.000000 ML estimate base freqs[0]: 0.323867 0.257374 0.149365 0.269394 
+
+
+Conducting final model optimizations on all 1 trees under GAMMA-based models ....
+
+Inference[0] final GAMMA-based Likelihood: -74287.490477 tree written to file /maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/v5_final/trees/RAxML_result.empBstrict
+
+
+Starting final GAMMA-based thorough Optimization on tree 0 likelihood -74287.490477 .... 
+
+Final GAMMA-based Score of best tree -74287.281044
+
+Program execution info written to /maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/v5_final/trees/RAxML_info.empBstrict
+Best-scoring ML tree written to: /maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/v5_final/trees/RAxML_bestTree.empBstrict
+
+Overall execution time: 5.553290 secs or 0.001543 hours or 0.000064 days
+

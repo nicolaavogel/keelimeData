@@ -1,0 +1,320 @@
+edDEndoLow	('endoCaller', 'PBNone_fin_500')	11960 -> 11960
+edDEndoLow	('endoCaller', 'PB10kHigh_fin_500')	11925 -> 11925
+edDEndoLow	('endoCaller', 'PB100kHigh_fin_500')	11664 -> 11664
+edDEndoLow	('endoCaller', 'PB500kHigh_fin_500')	11976 -> 11976
+edDEndoLow	('endoCaller', 'PB1myaHigh_fin_500')	11795 -> 11795
+edDEndoLow	('endoCaller', 'PB3myaHigh_fin_500')	10709 -> 10709
+edDEndoLow	('endoCaller', 'PB5myaHigh_fin_500')	8251 -> 8251
+edDEndoLow	('endoCaller', 'PB10myaHigh_fin_500')	2867 -> 2867
+edDEndoLow	('endoCaller', 'PB20myaHigh_fin_500')	0 -> 0
+edDEndoLow	('endoCaller', 'PB50myaHigh_fin_500')	0 -> 0
+edDEndoLow	('downsample', 'PBNone', 'strict', '500')	11414 -> 11459
+edDEndoLow	('divergence', 'PB10k', 'strict', '500')	11498 -> 11602
+edDEndoLow	('divergence', 'PB100k', 'strict', '500')	11188 -> 11311
+edDEndoLow	('divergence', 'PB500k', 'strict', '500')	11702 -> 11796
+edDEndoLow	('divergence', 'PB1mya', 'strict', '500')	11481 -> 11589
+edDEndoLow	('divergence', 'PB3mya', 'strict', '500')	11014 -> 11225
+edDEndoLow	('divergence', 'PB5mya', 'strict', '500')	11315 -> 11664
+edDEndoLow	('divergence', 'PB10mya', 'strict', '500')	8135 -> 8897
+edDEndoLow	('divergence', 'PB20mya', 'strict', '500')	2764 -> 3406
+edDEndoLow	('divergence', 'PB50mya', 'strict', '500')	0 -> 0
+edDEndoLow	('downsample', 'PBNone', 'normal', '500')	11414 -> 11484
+edDEndoLow	('divergence', 'PB10k', 'normal', '500')	11498 -> 11602
+edDEndoLow	('divergence', 'PB100k', 'normal', '500')	11188 -> 11313
+edDEndoLow	('divergence', 'PB500k', 'normal', '500')	11702 -> 11796
+edDEndoLow	('divergence', 'PB1mya', 'normal', '500')	11481 -> 11593
+edDEndoLow	('divergence', 'PB3mya', 'normal', '500')	11015 -> 11263
+edDEndoLow	('divergence', 'PB5mya', 'normal', '500')	11315 -> 11667
+edDEndoLow	('divergence', 'PB10mya', 'normal', '500')	8139 -> 8909
+edDEndoLow	('divergence', 'PB20mya', 'normal', '500')	2764 -> 3406
+edDEndoLow	('divergence', 'PB50mya', 'normal', '500')	0 -> 0
+edDEndoLow	('downsample', 'PBNone', 'reckless', '500')	11483 -> 11484
+edDEndoLow	('divergence', 'PB10k', 'reckless', '500')	11563 -> 11602
+edDEndoLow	('divergence', 'PB100k', 'reckless', '500')	11262 -> 11318
+edDEndoLow	('divergence', 'PB500k', 'reckless', '500')	11756 -> 11797
+edDEndoLow	('divergence', 'PB1mya', 'reckless', '500')	11535 -> 11594
+edDEndoLow	('divergence', 'PB3mya', 'reckless', '500')	11168 -> 11271
+edDEndoLow	('divergence', 'PB5mya', 'reckless', '500')	11384 -> 11670
+edDEndoLow	('divergence', 'PB10mya', 'reckless', '500')	8258 -> 8912
+edDEndoLow	('divergence', 'PB20mya', 'reckless', '500')	2764 -> 3406
+edDEndoLow	('divergence', 'PB50mya', 'reckless', '500')	0 -> 0
+edDEndoLow	('SPAdes', 'PBNone_fin_500')	0 -> 0
+edDEndoLow	('SPAdes', 'PB10kHigh_fin_500')	0 -> 0
+edDEndoLow	('SPAdes', 'PB100kHigh_fin_500')	0 -> 0
+edDEndoLow	('SPAdes', 'PB500kHigh_fin_500')	0 -> 0
+edDEndoLow	('SPAdes', 'PB1myaHigh_fin_500')	0 -> 0
+edDEndoLow	('SPAdes', 'PB3myaHigh_fin_500')	0 -> 0
+edDEndoLow	('SPAdes', 'PB5myaHigh_fin_500')	0 -> 0
+edDEndoLow	('SPAdes', 'PB10myaHigh_fin_500')	0 -> 0
+edDEndoLow	('SPAdes', 'PB20myaHigh_fin_500')	0 -> 0
+edDEndoLow	('SPAdes', 'PB50myaHigh_fin_500')	0 -> 0
+edDEndoLow	('endoCaller', 'PBNone_fin_5000')	16567 -> 16567
+edDEndoLow	('endoCaller', 'PB10kHigh_fin_5000')	16595 -> 16595
+edDEndoLow	('endoCaller', 'PB100kHigh_fin_5000')	16579 -> 16579
+edDEndoLow	('endoCaller', 'PB500kHigh_fin_5000')	16667 -> 16667
+edDEndoLow	('endoCaller', 'PB1myaHigh_fin_5000')	16609 -> 16609
+edDEndoLow	('endoCaller', 'PB3myaHigh_fin_5000')	16450 -> 16417
+edDEndoLow	('endoCaller', 'PB5myaHigh_fin_5000')	15378 -> 15378
+edDEndoLow	('endoCaller', 'PB10myaHigh_fin_5000')	10089 -> 10089
+edDEndoLow	('endoCaller', 'PB20myaHigh_fin_5000')	1626 -> 1626
+edDEndoLow	('endoCaller', 'PB50myaHigh_fin_5000')	0 -> 0
+edDEndoLow	('downsample', 'PBNone', 'strict', '5000')	16525 -> 16527
+edDEndoLow	('divergence', 'PB10k', 'strict', '5000')	16561 -> 16626
+edDEndoLow	('divergence', 'PB100k', 'strict', '5000')	16472 -> 16634
+edDEndoLow	('divergence', 'PB500k', 'strict', '5000')	16467 -> 16512
+edDEndoLow	('divergence', 'PB1mya', 'strict', '5000')	16430 -> 16565
+edDEndoLow	('divergence', 'PB3mya', 'strict', '5000')	16590 -> 16635
+edDEndoLow	('divergence', 'PB5mya', 'strict', '5000')	16624 -> 16427
+edDEndoLow	('divergence', 'PB10mya', 'strict', '5000')	15724 -> 15912
+edDEndoLow	('divergence', 'PB20mya', 'strict', '5000')	8164 -> 8905
+edDEndoLow	('divergence', 'PB50mya', 'strict', '5000')	272 -> 418
+edDEndoLow	('downsample', 'PBNone', 'normal', '5000')	16525 -> 16565
+edDEndoLow	('divergence', 'PB10k', 'normal', '5000')	16571 -> 16635
+edDEndoLow	('divergence', 'PB100k', 'normal', '5000')	16473 -> 16670
+edDEndoLow	('divergence', 'PB500k', 'normal', '5000')	16492 -> 16551
+edDEndoLow	('divergence', 'PB1mya', 'normal', '5000')	16467 -> 16592
+edDEndoLow	('divergence', 'PB3mya', 'normal', '5000')	16588 -> 16686
+edDEndoLow	('divergence', 'PB5mya', 'normal', '5000')	16625 -> 16507
+edDEndoLow	('divergence', 'PB10mya', 'normal', '5000')	15732 -> 16049
+edDEndoLow	('divergence', 'PB20mya', 'normal', '5000')	8165 -> 8916
+edDEndoLow	('divergence', 'PB50mya', 'normal', '5000')	272 -> 418
+edDEndoLow	('downsample', 'PBNone', 'reckless', '5000')	16527 -> 16566
+edDEndoLow	('divergence', 'PB10k', 'reckless', '5000')	16632 -> 16635
+edDEndoLow	('divergence', 'PB100k', 'reckless', '5000')	16541 -> 16670
+edDEndoLow	('divergence', 'PB500k', 'reckless', '5000')	16534 -> 16551
+edDEndoLow	('divergence', 'PB1mya', 'reckless', '5000')	16501 -> 16598
+edDEndoLow	('divergence', 'PB3mya', 'reckless', '5000')	16767 -> 16687
+edDEndoLow	('divergence', 'PB5mya', 'reckless', '5000')	16753 -> 16541
+edDEndoLow	('divergence', 'PB10mya', 'reckless', '5000')	15815 -> 16068
+edDEndoLow	('divergence', 'PB20mya', 'reckless', '5000')	8190 -> 8917
+edDEndoLow	('divergence', 'PB50mya', 'reckless', '5000')	273 -> 418
+edDEndoLow	('SPAdes', 'PBNone_fin_5000')	16306 -> 16306
+edDEndoLow	('SPAdes', 'PB10kHigh_fin_5000')	16082 -> 16082
+edDEndoLow	('SPAdes', 'PB100kHigh_fin_5000')	16599 -> 16555
+edDEndoLow	('SPAdes', 'PB500kHigh_fin_5000')	16032 -> 16032
+edDEndoLow	('SPAdes', 'PB1myaHigh_fin_5000')	15306 -> 15306
+edDEndoLow	('SPAdes', 'PB3myaHigh_fin_5000')	16236 -> 16263
+edDEndoLow	('SPAdes', 'PB5myaHigh_fin_5000')	16353 -> 16353
+edDEndoLow	('SPAdes', 'PB10myaHigh_fin_5000')	15744 -> 15744
+edDEndoLow	('SPAdes', 'PB20myaHigh_fin_5000')	16425 -> 16425
+edDEndoLow	('SPAdes', 'PB50myaHigh_fin_5000')	16737 -> 16737
+edDEndoLow	('endoCaller', 'PBNone_fin_25000')	16657 -> 16657
+edDEndoLow	('endoCaller', 'PB10kHigh_fin_25000')	16664 -> 16664
+edDEndoLow	('endoCaller', 'PB100kHigh_fin_25000')	16656 -> 16656
+edDEndoLow	('endoCaller', 'PB500kHigh_fin_25000')	16651 -> 16651
+edDEndoLow	('endoCaller', 'PB1myaHigh_fin_25000')	16683 -> 16683
+edDEndoLow	('endoCaller', 'PB3myaHigh_fin_25000')	16618 -> 16618
+edDEndoLow	('endoCaller', 'PB5myaHigh_fin_25000')	16270 -> 16270
+edDEndoLow	('endoCaller', 'PB10myaHigh_fin_25000')	13096 -> 13096
+edDEndoLow	('endoCaller', 'PB20myaHigh_fin_25000')	3842 -> 3842
+edDEndoLow	('endoCaller', 'PB50myaHigh_fin_25000')	0 -> 0
+edDEndoLow	('downsample', 'PBNone', 'strict', '25000')	16543 -> 16612
+edDEndoLow	('divergence', 'PB10k', 'strict', '25000')	16543 -> 16602
+edDEndoLow	('divergence', 'PB100k', 'strict', '25000')	16465 -> 16552
+edDEndoLow	('divergence', 'PB500k', 'strict', '25000')	16628 -> 16700
+edDEndoLow	('divergence', 'PB1mya', 'strict', '25000')	16552 -> 16588
+edDEndoLow	('divergence', 'PB3mya', 'strict', '25000')	16694 -> 16585
+edDEndoLow	('divergence', 'PB5mya', 'strict', '25000')	16438 -> 16475
+edDEndoLow	('divergence', 'PB10mya', 'strict', '25000')	16238 -> 16413
+edDEndoLow	('divergence', 'PB20mya', 'strict', '25000')	11147 -> 11459
+edDEndoLow	('divergence', 'PB50mya', 'strict', '25000')	859 -> 1196
+edDEndoLow	('downsample', 'PBNone', 'normal', '25000')	16543 -> 16637
+edDEndoLow	('divergence', 'PB10k', 'normal', '25000')	16537 -> 16606
+edDEndoLow	('divergence', 'PB100k', 'normal', '25000')	16506 -> 16562
+edDEndoLow	('divergence', 'PB500k', 'normal', '25000')	16690 -> 16710
+edDEndoLow	('divergence', 'PB1mya', 'normal', '25000')	16581 -> 16614
+edDEndoLow	('divergence', 'PB3mya', 'normal', '25000')	16709 -> 16652
+edDEndoLow	('divergence', 'PB5mya', 'normal', '25000')	16575 -> 16550
+edDEndoLow	('divergence', 'PB10mya', 'normal', '25000')	16476 -> 16599
+edDEndoLow	('divergence', 'PB20mya', 'normal', '25000')	11147 -> 11480
+edDEndoLow	('divergence', 'PB50mya', 'normal', '25000')	859 -> 1197
+edDEndoLow	('downsample', 'PBNone', 'reckless', '25000')	16682 -> 16662
+edDEndoLow	('divergence', 'PB10k', 'reckless', '25000')	16565 -> 16608
+edDEndoLow	('divergence', 'PB100k', 'reckless', '25000')	16556 -> 16570
+edDEndoLow	('divergence', 'PB500k', 'reckless', '25000')	16662 -> 16712
+edDEndoLow	('divergence', 'PB1mya', 'reckless', '25000')	16613 -> 16616
+edDEndoLow	('divergence', 'PB3mya', 'reckless', '25000')	16766 -> 16675
+edDEndoLow	('divergence', 'PB5mya', 'reckless', '25000')	16573 -> 16569
+edDEndoLow	('divergence', 'PB10mya', 'reckless', '25000')	16603 -> 16623
+edDEndoLow	('divergence', 'PB20mya', 'reckless', '25000')	11190 -> 11481
+edDEndoLow	('divergence', 'PB50mya', 'reckless', '25000')	859 -> 1197
+edDEndoLow	('SPAdes', 'PBNone_fin_25000')	16552 -> 16552
+edDEndoLow	('SPAdes', 'PB10kHigh_fin_25000')	16579 -> 16579
+edDEndoLow	('SPAdes', 'PB100kHigh_fin_25000')	16575 -> 16575
+edDEndoLow	('SPAdes', 'PB500kHigh_fin_25000')	16575 -> 16575
+edDEndoLow	('SPAdes', 'PB1myaHigh_fin_25000')	16603 -> 16603
+edDEndoLow	('SPAdes', 'PB3myaHigh_fin_25000')	16541 -> 16541
+edDEndoLow	('SPAdes', 'PB5myaHigh_fin_25000')	16720 -> 16720
+edDEndoLow	('SPAdes', 'PB10myaHigh_fin_25000')	17017 -> 17017
+edDEndoLow	('SPAdes', 'PB20myaHigh_fin_25000')	17017 -> 17017
+edDEndoLow	('SPAdes', 'PB50myaHigh_fin_25000')	17017 -> 17017
+edDNovoLow	('SPAdes', 'PBNone_fin_100000')	16552 -> 16552
+edDNovoLow	('SPAdes', 'PBNone_fin_75000')	16551 -> 16551
+edDNovoLow	('SPAdes', 'PBNone_fin_50000')	16552 -> 16552
+edDNovoLow	('SPAdes', 'PBNone_fin_25000')	16552 -> 16552
+edDNovoLow	('SPAdes', 'PBNone_fin_10000')	16551 -> 16551
+edDNovoLow	('SPAdes', 'PBNone_fin_5000')	16306 -> 16306
+edDNovoLow	('SPAdes', 'PBNone_fin_1000')	0 -> 0
+edDNovoLow	('endoCaller', 'PBNone_fin_100000')	16707 -> 16707
+edDNovoLow	('endoCaller', 'PBNone_fin_75000')	16646 -> 16646
+edDNovoLow	('endoCaller', 'PBNone_fin_50000')	16682 -> 16682
+edDNovoLow	('endoCaller', 'PBNone_fin_25000')	16657 -> 16657
+edDNovoLow	('endoCaller', 'PBNone_fin_10000')	16640 -> 16640
+edDNovoLow	('endoCaller', 'PBNone_fin_5000')	16567 -> 16567
+edDNovoLow	('endoCaller', 'PBNone_fin_1000')	15400 -> 15400
+edDNovoLow	('downsample', 'PBNone', 'strict', '100000')	16550 -> 16481
+edDNovoLow	('downsample', 'PBNone', 'strict', '75000')	16577 -> 16620
+edDNovoLow	('downsample', 'PBNone', 'strict', '50000')	16537 -> 16504
+edDNovoLow	('downsample', 'PBNone', 'strict', '25000')	16543 -> 16612
+edDNovoLow	('downsample', 'PBNone', 'strict', '10000')	16646 -> 16617
+edDNovoLow	('downsample', 'PBNone', 'strict', '5000')	16525 -> 16527
+edDNovoLow	('downsample', 'PBNone', 'strict', '1000')	15248 -> 15279
+edDNovoLow	('downsample', 'PBNone', 'normal', '100000')	16554 -> 16550
+edDNovoLow	('downsample', 'PBNone', 'normal', '75000')	16553 -> 16622
+edDNovoLow	('downsample', 'PBNone', 'normal', '50000')	16537 -> 16560
+edDNovoLow	('downsample', 'PBNone', 'normal', '25000')	16561 -> 16637
+edDNovoLow	('downsample', 'PBNone', 'normal', '10000')	16646 -> 16634
+edDNovoLow	('downsample', 'PBNone', 'normal', '5000')	16525 -> 16565
+edDNovoLow	('downsample', 'PBNone', 'normal', '1000')	15202 -> 15293
+edDNovoLow	('downsample', 'PBNone', 'reckless', '100000')	16584 -> 16579
+edDNovoLow	('downsample', 'PBNone', 'reckless', '75000')	16596 -> 16622
+edDNovoLow	('downsample', 'PBNone', 'reckless', '50000')	16596 -> 16576
+edDNovoLow	('downsample', 'PBNone', 'reckless', '25000')	16567 -> 16662
+edDNovoLow	('downsample', 'PBNone', 'reckless', '10000')	16646 -> 16636
+edDNovoLow	('downsample', 'PBNone', 'reckless', '5000')	16527 -> 16566
+edDNovoLow	('downsample', 'PBNone', 'reckless', '1000')	15202 -> 15293
+edDNovoLow	('SPAdes', 'PBHigh_fin_100000')	16550 -> 16550
+edDNovoLow	('SPAdes', 'PBHigh_fin_75000')	16552 -> 16552
+edDNovoLow	('SPAdes', 'PBHigh_fin_50000')	16585 -> 16585
+edDNovoLow	('SPAdes', 'PBHigh_fin_25000')	16571 -> 16571
+edDNovoLow	('SPAdes', 'PBHigh_fin_10000')	16520 -> 16520
+edDNovoLow	('SPAdes', 'PBHigh_fin_5000')	16248 -> 16248
+edDNovoLow	('SPAdes', 'PBHigh_fin_1000')	0 -> 0
+edDNovoLow	('endoCaller', 'PBHigh_fin_100000')	16656 -> 16656
+edDNovoLow	('endoCaller', 'PBHigh_fin_75000')	16638 -> 16638
+edDNovoLow	('endoCaller', 'PBHigh_fin_50000')	16663 -> 16663
+edDNovoLow	('endoCaller', 'PBHigh_fin_25000')	16692 -> 16692
+edDNovoLow	('endoCaller', 'PBHigh_fin_10000')	16616 -> 16616
+edDNovoLow	('endoCaller', 'PBHigh_fin_5000')	16602 -> 16602
+edDNovoLow	('endoCaller', 'PBHigh_fin_1000')	15202 -> 15202
+edDNovoLow	('downsample', 'PBHigh', 'strict', '100000')	16357 -> 16689
+edDNovoLow	('downsample', 'PBHigh', 'strict', '75000')	16507 -> 16548
+edDNovoLow	('downsample', 'PBHigh', 'strict', '50000')	16611 -> 16531
+edDNovoLow	('downsample', 'PBHigh', 'strict', '25000')	16585 -> 16518
+edDNovoLow	('downsample', 'PBHigh', 'strict', '10000')	16648 -> 16635
+edDNovoLow	('downsample', 'PBHigh', 'strict', '5000')	16585 -> 16620
+edDNovoLow	('downsample', 'PBHigh', 'strict', '1000')	14849 -> 15046
+edDNovoLow	('downsample', 'PBHigh', 'normal', '100000')	16570 -> 16707
+edDNovoLow	('downsample', 'PBHigh', 'normal', '75000')	16497 -> 16571
+edDNovoLow	('downsample', 'PBHigh', 'normal', '50000')	16641 -> 16555
+edDNovoLow	('downsample', 'PBHigh', 'normal', '25000')	16583 -> 16528
+edDNovoLow	('downsample', 'PBHigh', 'normal', '10000')	16652 -> 16649
+edDNovoLow	('downsample', 'PBHigh', 'normal', '5000')	16585 -> 16633
+edDNovoLow	('downsample', 'PBHigh', 'normal', '1000')	14850 -> 15059
+edDNovoLow	('downsample', 'PBHigh', 'reckless', '100000')	16420 -> 16707
+edDNovoLow	('downsample', 'PBHigh', 'reckless', '75000')	16582 -> 16598
+edDNovoLow	('downsample', 'PBHigh', 'reckless', '50000')	16669 -> 16569
+edDNovoLow	('downsample', 'PBHigh', 'reckless', '25000')	16612 -> 16528
+edDNovoLow	('downsample', 'PBHigh', 'reckless', '10000')	16681 -> 16652
+edDNovoLow	('downsample', 'PBHigh', 'reckless', '5000')	16629 -> 16636
+edDNovoLow	('downsample', 'PBHigh', 'reckless', '1000')	14990 -> 15059
+MissingSeq	('misModes', 'Marmota_baibacina', 'strict', '10000')	16185 -> 16069
+MissingSeq	('misModes', 'Marmota_baibacina', 'strict', '7500')	16197 -> 16069
+MissingSeq	('misModes', 'Marmota_baibacina', 'strict', '5000')	16074 -> 15966
+MissingSeq	('misModes', 'Marmota_baibacina', 'strict', '2500')	16007 -> 15682
+MissingSeq	('misModes', 'Marmota_baibacina', 'strict', '1000')	14927 -> 14755
+MissingSeq	('misModes', 'Marmota_baibacina', 'normal', '10000')	16186 -> 16358
+MissingSeq	('misModes', 'Marmota_baibacina', 'normal', '7500')	16199 -> 16401
+MissingSeq	('misModes', 'Marmota_baibacina', 'normal', '5000')	16074 -> 16427
+MissingSeq	('misModes', 'Marmota_baibacina', 'normal', '2500')	16007 -> 16372
+MissingSeq	('misModes', 'Marmota_baibacina', 'normal', '1000')	14662 -> 14970
+MissingSeq	('misModes', 'Marmota_baibacina', 'reckless', '10000')	16310 -> 16400
+MissingSeq	('misModes', 'Marmota_baibacina', 'reckless', '7500')	16300 -> 16423
+MissingSeq	('misModes', 'Marmota_baibacina', 'reckless', '5000')	16253 -> 16433
+MissingSeq	('misModes', 'Marmota_baibacina', 'reckless', '2500')	16230 -> 16386
+MissingSeq	('misModes', 'Marmota_baibacina', 'reckless', '1000')	14927 -> 14978
+MissingSeq	('SPAdes', 'Marmota_baibacinaHigh_fin_10000')	16442 -> 16442
+MissingSeq	('SPAdes', 'Marmota_baibacinaHigh_fin_7500')	16435 -> 16435
+MissingSeq	('SPAdes', 'Marmota_baibacinaHigh_fin_5000')	15970 -> 15971
+MissingSeq	('SPAdes', 'Marmota_baibacinaHigh_fin_2500')	4255 -> 4255
+MissingSeq	('SPAdes', 'Marmota_baibacinaHigh_fin_1000')	0 -> 0
+MissingSeq	('endoCaller', 'Marmota_baibacinaHigh_fin_10000')	15754 -> 15754
+MissingSeq	('endoCaller', 'Marmota_baibacinaHigh_fin_7500')	15611 -> 15611
+MissingSeq	('endoCaller', 'Marmota_baibacinaHigh_fin_5000')	15319 -> 15319
+MissingSeq	('endoCaller', 'Marmota_baibacinaHigh_fin_2500')	14684 -> 14684
+MissingSeq	('endoCaller', 'Marmota_baibacinaHigh_fin_1000')	12014 -> 12014
+MissingSeq	('misModes', 'CaveBear', 'strict', '10000')	16437 -> 16294
+MissingSeq	('misModes', 'CaveBear', 'strict', '7500')	16505 -> 16157
+MissingSeq	('misModes', 'CaveBear', 'strict', '5000')	16465 -> 16023
+MissingSeq	('misModes', 'CaveBear', 'strict', '2500')	16128 -> 15623
+MissingSeq	('misModes', 'CaveBear', 'strict', '1000')	14785 -> 14845
+MissingSeq	('misModes', 'CaveBear', 'normal', '10000')	16288 -> 16564
+MissingSeq	('misModes', 'CaveBear', 'normal', '7500')	16505 -> 16517
+MissingSeq	('misModes', 'CaveBear', 'normal', '5000')	16465 -> 16538
+MissingSeq	('misModes', 'CaveBear', 'normal', '2500')	16136 -> 16389
+MissingSeq	('misModes', 'CaveBear', 'normal', '1000')	14797 -> 15141
+MissingSeq	('misModes', 'CaveBear', 'reckless', '10000')	16368 -> 16582
+MissingSeq	('misModes', 'CaveBear', 'reckless', '7500')	16445 -> 16531
+MissingSeq	('misModes', 'CaveBear', 'reckless', '5000')	16499 -> 16570
+MissingSeq	('misModes', 'CaveBear', 'reckless', '2500')	16255 -> 16428
+MissingSeq	('misModes', 'CaveBear', 'reckless', '1000')	15028 -> 15144
+MissingSeq	('SPAdes', 'CaveBearHigh_fin_10000')	16543 -> 16519
+MissingSeq	('SPAdes', 'CaveBearHigh_fin_7500')	16543 -> 16520
+MissingSeq	('SPAdes', 'CaveBearHigh_fin_5000')	15735 -> 15723
+MissingSeq	('SPAdes', 'CaveBearHigh_fin_2500')	4278 -> 4278
+MissingSeq	('SPAdes', 'CaveBearHigh_fin_1000')	0 -> 0
+MissingSeq	('endoCaller', 'CaveBearHigh_fin_10000')	16273 -> 16273
+MissingSeq	('endoCaller', 'CaveBearHigh_fin_7500')	16307 -> 16307
+MissingSeq	('endoCaller', 'CaveBearHigh_fin_5000')	16188 -> 16188
+MissingSeq	('endoCaller', 'CaveBearHigh_fin_2500')	15359 -> 15359
+MissingSeq	('endoCaller', 'CaveBearHigh_fin_1000')	12704 -> 12704
+MissingSeq	('misModes', 'MammutAmer', 'strict', '10000')	15923 -> 15789
+MissingSeq	('misModes', 'MammutAmer', 'strict', '7500')	16081 -> 15943
+MissingSeq	('misModes', 'MammutAmer', 'strict', '5000')	15941 -> 15718
+MissingSeq	('misModes', 'MammutAmer', 'strict', '2500')	15387 -> 15315
+MissingSeq	('misModes', 'MammutAmer', 'strict', '1000')	13673 -> 13858
+MissingSeq	('misModes', 'MammutAmer', 'normal', '10000')	15923 -> 16295
+MissingSeq	('misModes', 'MammutAmer', 'normal', '7500')	16081 -> 16346
+MissingSeq	('misModes', 'MammutAmer', 'normal', '5000')	15941 -> 16264
+MissingSeq	('misModes', 'MammutAmer', 'normal', '2500')	15387 -> 16021
+MissingSeq	('misModes', 'MammutAmer', 'normal', '1000')	13673 -> 14060
+MissingSeq	('misModes', 'MammutAmer', 'reckless', '10000')	16177 -> 16335
+MissingSeq	('misModes', 'MammutAmer', 'reckless', '7500')	16260 -> 16354
+MissingSeq	('misModes', 'MammutAmer', 'reckless', '5000')	16060 -> 16276
+MissingSeq	('misModes', 'MammutAmer', 'reckless', '2500')	15560 -> 16030
+MissingSeq	('misModes', 'MammutAmer', 'reckless', '1000')	13790 -> 14063
+MissingSeq	('SPAdes', 'MammutAmerHigh_fin_10000')	16421 -> 16421
+MissingSeq	('SPAdes', 'MammutAmerHigh_fin_7500')	16394 -> 16394
+MissingSeq	('SPAdes', 'MammutAmerHigh_fin_5000')	16464 -> 16464
+MissingSeq	('SPAdes', 'MammutAmerHigh_fin_2500')	6658 -> 6658
+MissingSeq	('SPAdes', 'MammutAmerHigh_fin_1000')	0 -> 0
+MissingSeq	('endoCaller', 'MammutAmerHigh_fin_10000')	11772 -> 11772
+MissingSeq	('endoCaller', 'MammutAmerHigh_fin_7500')	11139 -> 11139
+MissingSeq	('endoCaller', 'MammutAmerHigh_fin_5000')	11151 -> 11151
+MissingSeq	('endoCaller', 'MammutAmerHigh_fin_2500')	8975 -> 8975
+MissingSeq	('endoCaller', 'MammutAmerHigh_fin_1000')	5964 -> 5964
+MissingSeq	('keelime_strict', 'Betula_27_4')	158547 -> 158115
+MissingSeq	('keelime_strict', 'Betula_20_5')	158458 -> 156583
+MissingSeq	('keelime_strict', 'Betula_13_7')	157486 -> 154934
+MissingSeq	('keelime_strict', 'Betula_6_8')	156540 -> 151327
+MissingSeq	('keelime_strict', 'Betula_2_7')	138921 -> 140383
+MissingSeq	('keelime_normal', 'Betula_27_4')	158613 -> 160213
+MissingSeq	('keelime_normal', 'Betula_20_5')	158483 -> 159606
+MissingSeq	('keelime_normal', 'Betula_13_7')	157535 -> 159749
+MissingSeq	('keelime_normal', 'Betula_6_8')	156551 -> 158599
+MissingSeq	('keelime_normal', 'Betula_2_7')	138977 -> 143105
+MissingSeq	('keelime_reckless', 'Betula_27_4')	158961 -> 160311
+MissingSeq	('keelime_reckless', 'Betula_20_5')	158963 -> 159714
+MissingSeq	('keelime_reckless', 'Betula_13_7')	158479 -> 159905
+MissingSeq	('keelime_reckless', 'Betula_6_8')	157706 -> 158813
+MissingSeq	('keelime_reckless', 'Betula_2_7')	140307 -> 143171
+MissingSeq	('SPAdes', 'Betula_nanaHigh_fin_97775')	134591 -> 134591
+MissingSeq	('SPAdes', 'Betula_nanaHigh_fin_73153')	134570 -> 134570
+MissingSeq	('SPAdes', 'Betula_nanaHigh_fin_48887')	131287 -> 131287
+MissingSeq	('SPAdes', 'Betula_nanaHigh_fin_24265')	61305 -> 61305
+MissingSeq	('SPAdes', 'Betula_nanaHigh_fin_9635')	2172 -> 2172
+MissingSeq	('endoCaller', 'Betula_nanaHigh_fin_97775')	106194 -> 106194
+MissingSeq	('endoCaller', 'Betula_nanaHigh_fin_73153')	106191 -> 106191
+MissingSeq	('endoCaller', 'Betula_nanaHigh_fin_48887')	106129 -> 106129
+MissingSeq	('endoCaller', 'Betula_nanaHigh_fin_24265')	105810 -> 105810
+MissingSeq	('endoCaller', 'Betula_nanaHigh_fin_9635')	96997 -> 96997

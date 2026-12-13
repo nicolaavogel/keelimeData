@@ -1,0 +1,18 @@
+sheet	mode	n	/maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/v5_final:median	/maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/v5_final:mean	/maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/v5_final:>=orig
+edDEndoLow	keelime_strict	30	-0	-7	15/30
+edDEndoLow	keelime_normal	30	+72	+156	27/30
+edDEndoLow	keelime_reckless	30	+24	+110	22/30
+edDEndoLow	all	90	+47	+86	64/90
+edDNovoLow	keelime_strict	14	-31	-46	6/14
+edDNovoLow	keelime_normal	14	+42	+38	9/14
+edDNovoLow	keelime_reckless	14	+2	+23	7/14
+edDNovoLow	all	42	+4	+5	22/42
+MissingSeq_mito	keelime_strict	15	-138	-174	2/15
+MissingSeq_mito	keelime_normal	15	+308	+289	15/15
+MissingSeq_mito	keelime_reckless	15	+156	+165	15/15
+MissingSeq_mito	all	45	+123	+93	32/45
+MissingSeq_birch	keelime_strict	5	-1875	-1722	1/5
+MissingSeq_birch	keelime_normal	5	+2048	+2223	5/5
+MissingSeq_birch	keelime_reckless	5	+1350	+1500	5/5
+MissingSeq_birch	all	15	+1350	+667	11/15
+time /maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/v5_final: 100000 reads 9.8 CPU-min 3.36 GB; 75000 reads 7.2 CPU-min 2.66 GB; 50000 reads 5.1 CPU-min 1.92 GB; 25000 reads 2.6 CPU-min 1.21 GB; 10000 reads 1.1 CPU-min 0.75 GB; 5000 reads 0.7 CPU-min 0.60 GB; 1000 reads 0.2 CPU-min 0.43 GB

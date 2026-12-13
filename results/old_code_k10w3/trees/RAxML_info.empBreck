@@ -1,0 +1,111 @@
+IMPORTANT WARNING: Alignment column 1570 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 2904 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 2905 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6495 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6496 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6497 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6851 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6852 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6853 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6854 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6855 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6857 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6858 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6860 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 6861 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 7843 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 8105 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9195 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9196 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 9197 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10361 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10362 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10363 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 10364 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15971 contains only undetermined values which will be treated as missing data
+IMPORTANT WARNING: Alignment column 15972 contains only undetermined values which will be treated as missing data
+
+IMPORTANT WARNING
+Found 26 columns that contain only undetermined values which will be treated as missing data.
+Normally these columns should be excluded from the analysis.
+
+Just in case you might need it, an alignment file with 
+undetermined columns removed is printed to file empBreck_aln.fa.reduced
+
+
+Using BFGS method to optimize GTR rate parameters, to disable this specify "--no-bfgs" 
+
+
+Alignment has 26 completely undetermined sites that will be automatically removed from the input data
+
+
+
+This is RAxML version 8.2.12 released by Alexandros Stamatakis on May 2018.
+
+With greatly appreciated code contributions by:
+Andre Aberer      (HITS)
+Simon Berger      (HITS)
+Alexey Kozlov     (HITS)
+Kassian Kobert    (HITS)
+David Dao         (KIT and HITS)
+Sarah Lutteropp   (KIT and HITS)
+Nick Pattengale   (Sandia)
+Wayne Pfeiffer    (SDSC)
+Akifumi S. Tanabe (NRIFS)
+Charlie Taylor    (UF)
+
+
+Alignment has 2963 distinct alignment patterns
+
+Proportion of gaps and completely undetermined characters in this alignment: 4.21%
+
+RAxML rapid hill-climbing mode
+
+Using 1 distinct models/data partitions with joint branch length optimization
+
+
+Executing 1 inferences on the original alignment using 1 distinct complete random trees
+
+All free model parameters will be estimated by RAxML
+ML estimate of 25 per site rate categories
+
+Likelihood of final tree will be evaluated and optimized under GAMMA
+
+GAMMA Model parameters will be estimated up to an accuracy of 0.1000000000 Log Likelihood units
+
+Partition: 0
+Alignment Patterns: 2963
+Name: No Name Provided
+DataType: DNA
+Substitution Matrix: HKY85
+Base frequencies: ML estimate
+
+
+
+
+RAxML was called as follows:
+
+raxmlHPC-PTHREADS -s empBreck_aln.fa -m GTRCATX -n empBreck -p 76 -T 8 -d --HKY85 
+
+
+Partition: 0 with name: No Name Provided
+Initial base frequencies, prior to ML estimate: 0.250 0.250 0.250 0.250 
+
+Inference[0]: Time 6.938719 CAT-based likelihood -62636.453079, best rearrangement setting 10
+alpha[0]: 1.000000 rates[0] ac ag at cg ct gt: 1.000000 56.484566 1.000000 1.000000 56.484566 1.000000 ML estimate base freqs[0]: 0.320571 0.258278 0.152118 0.269033 
+
+
+Conducting final model optimizations on all 1 trees under GAMMA-based models ....
+
+Inference[0] final GAMMA-based Likelihood: -74382.161496 tree written to file /maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/min_sen/trees/RAxML_result.empBreck
+
+
+Starting final GAMMA-based thorough Optimization on tree 0 likelihood -74382.161496 .... 
+
+Final GAMMA-based Score of best tree -74379.352413
+
+Program execution info written to /maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/min_sen/trees/RAxML_info.empBreck
+Best-scoring ML tree written to: /maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/min_sen/trees/RAxML_bestTree.empBreck
+
+Overall execution time: 15.945117 secs or 0.004429 hours or 0.000185 days
+

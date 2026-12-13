@@ -1,0 +1,18 @@
+sheet	mode	n	/maps/projects/caeg/people/bfj994/keelime/keelime_benchmark/results/old_code_k10w3:median	/maps/projects/caeg/people/bfj994/keelime/keelime_benchmark/results/old_code_k10w3:mean	/maps/projects/caeg/people/bfj994/keelime/keelime_benchmark/results/old_code_k10w3:>=orig
+edDEndoLow	keelime_strict	30	-41	-177	11/30
+edDEndoLow	keelime_normal	30	+29	+86	20/30
+edDEndoLow	keelime_reckless	30	-24	+54	13/30
+edDEndoLow	all	90	-4	-12	44/90
+edDNovoLow	keelime_strict	14	-164	-278	1/14
+edDNovoLow	keelime_normal	14	+24	-0	9/14
+edDNovoLow	keelime_reckless	14	-27	-7	4/14
+edDNovoLow	all	42	-29	-95	14/42
+MissingSeq_mito	keelime_strict	15	-419	-394	3/15
+MissingSeq_mito	keelime_normal	15	+202	+182	11/15
+MissingSeq_mito	keelime_reckless	15	+59	+65	10/15
+MissingSeq_mito	all	45	+38	-49	24/45
+MissingSeq_birch	keelime_strict	5	+0	+0	5/5
+MissingSeq_birch	keelime_normal	5	+0	+0	5/5
+MissingSeq_birch	keelime_reckless	5	+0	+0	5/5
+MissingSeq_birch	all	15	+0	+0	15/15
+time /maps/projects/caeg/people/bfj994/keelime/keelime_benchmark/results/old_code_k10w3: 100000 reads 12.9 CPU-min 3.33 GB; 75000 reads 10.7 CPU-min 2.61 GB; 50000 reads 6.0 CPU-min 1.91 GB; 25000 reads 3.0 CPU-min 1.17 GB; 10000 reads 1.4 CPU-min 0.73 GB; 5000 reads 0.8 CPU-min 0.58 GB; 1000 reads 0.2 CPU-min 0.41 GB

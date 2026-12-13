@@ -1,0 +1,14 @@
+python editDist.py keelime100kHighConsensus_prank.best.fas 0 t100kHigh.kee
+python editDist.py keelime10kHighConsensus_prank.best.fas 0 t10kHigh.kee
+python editDist.py keelime1kHighConsensus_prank.best.fas 0 t1kHigh.kee
+python editDist.py keelime5kHighConsensus_prank.best.fas 0 t5kHigh.kee
+python editDist.py keelime50kHighConsensus_prank.best.fas 0 t50kHigh.kee
+python editDist.py keelime75kHighConsensus_prank.best.fas 0 t75kHigh.kee
+python editDist.py keelime25kHighConsensus_prank.best.fas 0 t25kHigh.kee
+python editDist.py keelime25kNoneConsensus_prank.best.fas 0 t25kNone.kee
+python editDist.py keelime75kNoneConsensus_prank.best.fas 0 t75kNone.kee
+python editDist.py keelime5kNoneConsensus_prank.best.fas 0 t5kNone.kee
+python editDist.py keelime50kNoneConsensus_prank.best.fas 0 t50kNone.kee
+python editDist.py keelime10kNoneConsensus_prank.best.fas 0 t10kNone.kee
+python editDist.py keelime1kNoneConsensus_prank.best.fas 0 t1kNone.kee
+python editDist.py keelime100kNoneConsensus_prank.best.fas 0 t100kNone.kee
