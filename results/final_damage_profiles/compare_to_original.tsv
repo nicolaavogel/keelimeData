@@ -11,8 +11,8 @@ MissingSeq_mito	keelime_strict	15	-138	-174	2/15
 MissingSeq_mito	keelime_normal	15	+308	+289	15/15
 MissingSeq_mito	keelime_reckless	15	+156	+165	15/15
 MissingSeq_mito	all	45	+123	+93	32/45
-MissingSeq_birch	keelime_strict	5	-1875	-1722	1/5
-MissingSeq_birch	keelime_normal	5	+2048	+2223	5/5
-MissingSeq_birch	keelime_reckless	5	+1350	+1500	5/5
-MissingSeq_birch	all	15	+1350	+667	11/15
+MissingSeq_birch	keelime_strict	5	+1834	+2137	5/5
+MissingSeq_birch	keelime_normal	5	+2180	+2379	5/5
+MissingSeq_birch	keelime_reckless	5	+1262	+1615	5/5
+MissingSeq_birch	all	15	+1549	+2044	15/15
 time /maps/projects/caeg/people/bfj994/keelime/rerun_vgan4/v5_final_dmg: 100000 reads 6.4 CPU-min 4.22 GB; 75000 reads 4.9 CPU-min 3.29 GB; 50000 reads 3.4 CPU-min 2.35 GB; 25000 reads 1.8 CPU-min 1.46 GB; 10000 reads 0.8 CPU-min 0.87 GB; 5000 reads 0.5 CPU-min 0.68 GB; 1000 reads 0.1 CPU-min 0.45 GB

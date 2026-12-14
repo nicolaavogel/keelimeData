@@ -241,9 +241,14 @@ Each was checked to give identical output to the version before it.
 | MissingSeq, mitochondrial | strict | −419 (3/15) | −138 (2/15) | (same runs as final) |
 | | normal | +202 (11/15) | +308 (15/15) | |
 | | reckless | +59 (10/15) | +156 (15/15) | |
-| MissingSeq, dwarf birch | strict | not run | −1875 (1/5) | (same runs as final) |
-| | normal | not run | +2048 (5/5) | |
-| | reckless | not run | +1350 (5/5) | |
+| MissingSeq, dwarf birch | strict | not run | −1875 (1/5) | +1834 (5/5) |
+| | normal | not run | +2048 (5/5) | +2180 (5/5) |
+| | reckless | not run | +1350 (5/5) | +1262 (5/5) |
+
+Dwarf birch with damage profiles: simulated runs with dhigh (the simulation profile); Kap København trees with the
+damage profile of the Kap København mastodon (same site). Strict mode masks damaged sites without a profile, hence
+its drop in "final"; with the profile it is above the published values at every coverage. The Kap København consensus
+sequences have about a third fewer N's (e.g. B3 strict 7141 → 4238) and the sample placement in the trees is the same.
 
 misExp (with damage profiles), mean correct bases: old code 15987, final 16067.
 
@@ -270,8 +275,9 @@ misExp (with damage profiles), mean correct bases: old code 15987, final 16067.
 - [ ] The read overlap check tolerates a few interior transitions.
 - [ ] Database versions (2026 MSAs), vg 1.76, k10/w3 minimizers.
 - [ ] Runtime numbers taken from `results/final/tables/time_kee.tsv`, not the published ones.
-- [ ] Which results include damage profiles (misExp only; `final_damage_profiles` is extra).
+- [ ] Which results include damage profiles (misExp only; `final_damage_profiles` adds them to divergence, PBHigh
+      downsample and dwarf birch: dhigh for simulated reads, the Kap København mastodon profile for the Kap København birch).
 - [ ] The 50 Mya / 500 read sample: no reads map, scored as 0.
 - [ ] SPAdes `-k 21` for all samples; SPAdes/endoCaller values are from the rerun (nearly identical to the published).
-- [ ] Dwarf birch: rerun with the new keelime and new Betula databases; strict mode lower (no damage profiles), normal
-      and reckless higher; empirical B3 now really from B3's reads.
+- [ ] Dwarf birch: rerun with the new keelime and new Betula databases; strict mode lower without damage profiles
+      (−1875) and higher with them (+1834); normal and reckless higher either way; empirical B3 now really from B3's reads.

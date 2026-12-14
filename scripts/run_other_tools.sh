@@ -12,11 +12,22 @@
 #
 # Usage: [VGAN=...] [SPADES="python spades.py"] [QUAST_PATH=dir] [ENDOCALLER=...] [BAM2PROF=...] [J=8] \
 #        scripts/run_other_tools.sh OUT_DIR [stage ...]     stages: tools keelime trees score (default: all)
+# Dwarf birch with damage profiles (results/final_damage_profiles): rerun only the keelime stages into another
+# folder, with KEE_ARGS passed to keelime and KEE_SET = all|sim|emp, then combine them (scripts/combine_birch_dmg.sh):
+#   EXTRA_NAME=extra_dmg_dhigh KEE_SET=sim KEE_ARGS="--deam5p data/damage_profiles/dhigh5p.prof --deam3p data/damage_profiles/dhigh3p.prof" \
+#     scripts/run_other_tools.sh OUT_DIR keelime score
+#   EXTRA_NAME=extra_dmg_kapk KEE_SET=emp KEE_ARGS="--deam5p data/damage_profiles/kapk_mastodon_5p.prof --deam3p data/damage_profiles/kapk_mastodon_3p.prof" \
+#     scripts/run_other_tools.sh OUT_DIR keelime trees
+# (SPAdes/endoCaller results are taken from OUT_DIR/extra, so run the default first.)
 # Needs bwa, samtools, mafft, raxmlHPC-PTHREADS, python3 on PATH; databases Betula + Betula_wo in KEELIME_DIR.
 set -uo pipefail
 . "$(dirname "${BASH_SOURCE[0]}")/config.sh"
 OUT=${1:?usage: run_other_tools.sh OUT_DIR [stage ...]}; shift; mkdir -p "$OUT"; OUT=$(cd "$OUT" && pwd)
-X=$OUT/extra; mkdir -p "$X"/{refs,spades,quast,endo,kee,trees,score,logs}
+X=$OUT/${EXTRA_NAME:-extra}; mkdir -p "$X"/{refs,spades,quast,kee,trees,logs}
+KEE_ARGS=${KEE_ARGS:-}; KEE_SET=${KEE_SET:-all}
+if [ "$X" != "$OUT/extra" ]; then   # keelime-only rerun: reuse the SPAdes/endoCaller results of OUT_DIR/extra
+  for d in score endo; do [ -e "$X/$d" ] || ln -s "$OUT/extra/$d" "$X/$d"; done
+else mkdir -p "$X"/{endo,score}; fi
 SPADES=${SPADES:-spades.py}            # e.g. "/path/env/bin/python /path/env/bin/spades.py" (SPAdes 4.2.0)
 QUAST_PATH=${QUAST_PATH:-}             # bin dir of the QUAST env, put first on PATH when QUAST runs (QUAST 5.3.0)
 ENDOCALLER=${ENDOCALLER:-endoCaller}   # schmutzi endoCaller
@@ -24,7 +35,7 @@ BAM2PROF=${BAM2PROF:-bam2prof}
 J=${J:-8}
 REFS=$BASE/data/refs; PANEL=$BASE/data/tree_panel
 ESIM=$SCRIPTS/editDist_sim.py; EMIS=$SCRIPTS/editDist_misExp.py; ROT=$SCRIPTS/rotate_by_substring.py
-export X VGAN SPADES QUAST_PATH ENDOCALLER BAM2PROF KEELIME_DIR SCRIPTS ROT EMIS PANEL
+export KEE_ARGS X VGAN SPADES QUAST_PATH ENDOCALLER BAM2PROF KEELIME_DIR SCRIPTS ROT EMIS PANEL
 ST=$X/STATUS.txt; status(){ echo "[$(date '+%F %T')] $*" >> "$ST"; }
 
 # ---- sample table: id|reads|endoCaller reference|truth|editDist --------------------------------------------------
@@ -89,7 +100,7 @@ kee_one(){
   w=$X/kee/work/$op; mkdir -p "$w" "$X/kee/log"
   for f in "$KEELIME_DIR"/$db.* "$KEELIME_DIR"/keelime_db.clade; do ln -sfn "$f" "$w/"; done
   python3 "$SCRIPTS/timecmd.py" "$X/kee/log/$op.time" "$VGAN" keelime -fq1 "$fq" --keelime_dir "$w/" --dbprefix "$db" \
-      -o "$X/kee/$op" -t 4 -z "$w/" -M "$db.rec" -p "$pth" --mode "$mode" -uR > "$X/kee/log/$op.out" 2> "$X/kee/log/$op.err"; rc=$?
+      -o "$X/kee/$op" -t 4 -z "$w/" -M "$db.rec" -p "$pth" --mode "$mode" -uR $KEE_ARGS > "$X/kee/log/$op.out" 2> "$X/kee/log/$op.err"; rc=$?
   [ -f "$X/kee/${op}Consensus.fa.gz" ] && gunzip -f "$X/kee/${op}Consensus.fa.gz"
   rm -rf "$w"; echo "$op rc=$rc"
 }
@@ -121,9 +132,9 @@ if has tools; then
 fi
 if has keelime; then
   [ -s "$KEELIME_DIR/Betula_wo.rec.min" ] && [ -s "$KEELIME_DIR/Betula.rec.min" ] || { status "no Betula DBs in $KEELIME_DIR (db/build_dbs.sh)"; exit 1; }
-  { for n in 9635:2_7 24265:6_8 48887:13_7 73153:20_5 97775:27_4; do for m in strict normal reckless; do
+  { [ "$KEE_SET" != emp ] && for n in 9635:2_7 24265:6_8 48887:13_7 73153:20_5 97775:27_4; do for m in strict normal reckless; do
       echo "kee${n##*:}$m|Betula_wo|NC_039996.1_Betula_pubescens_chloroplast_complete_genome|$READS/Betula_nanaHigh_fin_${n%%:*}.fq.gz|$m"; done; done
-    for b in B1 B2 B3; do for m in strict normal reckless; do
+    [ "$KEE_SET" != sim ] && for b in B1 B2 B3; do for m in strict normal reckless; do
       echo "kee$b$m|Betula|NC_033978.1_Betula_nana_chloroplast_complete_genome|$READS/${b}_unmapped.fastq.gz|$m"; done; done; } > "$X/kee/jobs.txt"
   nice -n 19 "$PARALLEL_BIN" -j 6 --joblog "$X/logs/kee.joblog" kee_one :::: "$X/kee/jobs.txt" > "$X/logs/kee.out" 2>&1
   status "keelime dwarf birch: $(grep -c 'rc=0' "$X/logs/kee.out") ok, $(grep -E -c 'rc=[1-9]' "$X/logs/kee.out") failed"

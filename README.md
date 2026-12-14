@@ -17,7 +17,8 @@ data/truth/            true sequences the consensus sequences are scored against
 data/refs/             mapping references for endoCaller (as in the original analysis)
 data/tree_panel/       Betulaceae chloroplast panel (rotated to a common start) + Morella outgroup, dwarf birch trees
                        (the consensus sequences are rotated to the same start by scripts/rotate_to_panel.py)
-data/damage_profiles/  high-damage profiles (dhigh5p/3p) given to keelime with --deam5p/--deam3p
+data/damage_profiles/  damage profiles given to keelime with --deam5p/--deam3p: dhigh5p/3p (the simulation profile)
+                       and kapk_mastodon_5p/3p (Kap København mastodon, used for the Kap København birch)
 db/msa/                MSAs the keelime databases are built from (2026 mito families, Betula chloroplasts)
 db/trees/              family trees of the databases (used for the supplementary tree plots)
 db/build_dbs.sh        builds the keelime databases into keelime_dir/ (not in git, ~230 MB)
@@ -74,9 +75,9 @@ and the number of rows at or above the original:
 | MissingSeq, mitochondrial | strict | −419 (3/15) | **−138 (2/15)** | (same runs as final) |
 | | normal | +202 (11/15) | **+308 (15/15)** | |
 | | reckless | +59 (10/15) | **+156 (15/15)** | |
-| MissingSeq, dwarf birch | strict | – | **−1875 (1/5)** | (same runs as final) |
-| | normal | – | **+2048 (5/5)** | |
-| | reckless | – | **+1350 (5/5)** | |
+| MissingSeq, dwarf birch | strict | – | **−1875 (1/5)** | +1834 (5/5) |
+| | normal | – | **+2048 (5/5)** | +2180 (5/5) |
+| | reckless | – | **+1350 (5/5)** | +1262 (5/5) |
 
 The dwarf birch rows were not rerun with the old code ("–"); its consensus is ~160 kb, so the differences
 are larger in absolute numbers.
@@ -85,8 +86,12 @@ are larger in absolute numbers.
 - `results/final`: vgan v4 with the keelime changes in KEELIME_CHANGES.md (vgan branch `nicola_dev_check`, base commit 3e0b684;
   the code is in the vgan repository).
   CPU time for 100k reads 9.8 min (old code 12.9 min), memory 3.4 GB.
-- `results/final_damage_profiles`: as final, but the divergence and PBHigh downsample runs also get the
-  high-damage profiles (`DAMAGE=1`). The original analysis gave no profiles to these runs.
+- `results/final_damage_profiles`: as final, but with damage profiles where the original analysis gave none:
+  divergence and PBHigh downsample runs (`DAMAGE=1`) and the simulated dwarf birch get the high-damage profiles
+  (dhigh, the profile they were simulated with); the Kap København birch trees use the damage profile of the
+  Kap København mastodon (same site and samples). See `extra/README.txt` there and `scripts/combine_birch_dmg.sh`.
+  With profiles, strict mode on the simulated birch goes from −1875 to +1834 (it masks damaged sites without them);
+  the Kap København consensus sequences have about a third fewer N's and the trees place the samples the same way.
 - The 3 failed runs in each set are the 50 Mya / 500 read samples: no read maps, keelime stops with
   "No reads are mapped" (scored as 0).
 
